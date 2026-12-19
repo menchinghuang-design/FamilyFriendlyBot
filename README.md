@@ -3,7 +3,7 @@
 檔案說明：
 
 family_friendly_robot.py：整合後的主程式，直接跑這支就可以。
-components_raw/：之前開發時拆開寫的各個模組原始檔，純粹留作紀錄，。
+components/：之前開發時拆開寫的各個模組原始檔，純粹留作紀錄。
 
 申請 LINE Bot 步驟：
 
